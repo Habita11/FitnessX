@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <ImageView
+        android:id="@+id/exercise_schedule_bg"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="15dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/schedule_bg"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/exercise_calender_icon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="30dp"
+        android:src="@drawable/calendar"
+        app:layout_constraintBottom_toBottomOf="@id/exercise_schedule_bg"
+        app:layout_constraintStart_toStartOf="@id/exercise_schedule_bg"
+        app:layout_constraintTop_toTopOf="@id/exercise_schedule_bg"
+        app:tint="@color/DARK_GREY" />
+
+    <TextView
+        android:id="@+id/exercise_workout_schedule_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="15dp"
+        android:fontFamily="@font/poppins_regular"
+        android:text="Schedule-Workout"
+        app:layout_constraintBottom_toBottomOf="@id/exercise_schedule_bg"
+        app:layout_constraintStart_toEndOf="@id/exercise_calender_icon"
+        app:layout_constraintTop_toTopOf="@id/exercise_schedule_bg" />
+
+    <TextView
+        android:id="@+id/exercise_workout_schedule_time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="15dp"
+        android:fontFamily="@font/poppins_regular"
+        android:text="5/27, 09:00 AM"
+        app:layout_constraintBottom_toBottomOf="@id/exercise_schedule_bg"
+app:layout_constraintEnd_toStartOf="@id/exercise_schedule_goto_icon"        app:layout_constraintTop_toTopOf="@id/exercise_schedule_bg" />
+
+    <ImageView
+        android:id="@+id/exercise_schedule_goto_icon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="30dp"
+        android:src="@drawable/arrow_right_2"
+        app:layout_constraintBottom_toBottomOf="@id/exercise_schedule_bg"
+        app:layout_constraintTop_toTopOf="@id/exercise_schedule_bg"
+        app:layout_constraintEnd_toEndOf="@id/exercise_schedule_bg"
+        app:tint="@color/DARK_GREY" />
+</androidx.constraintlayout.widget.ConstraintLayout>

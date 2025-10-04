@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#1D1617</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="PRIMARY_COLOR">#92A3FD</color>
+    <color name="PRIMARY_COLOR_GRADIENT">#9DCEFF</color>
+    <color name="SECONDARY_COLOR">#C58BF2</color>
+    <color name="SECONDARY_COLOR_GRADIENT">#EEA4CE</color>
+    <color name="DARK_GREY">#7B6F72</color>
+    <color name="SEMI_LIGHT_GREY">#C3C0C0</color>
+    <color name="LIGHT_GREY">#EDEAEA</color>
+    <color name="BORDER_COLOR">#F7F8F8</color>
+</resources>

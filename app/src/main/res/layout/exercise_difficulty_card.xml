@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <ImageView
+        android:id="@+id/difficulty_bg"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="15dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/difficulty_bg"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.0" />
+
+    <ImageView
+        android:id="@+id/exercise_difficulty_icon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="30dp"
+        android:src="@drawable/swap"
+        app:layout_constraintBottom_toBottomOf="@id/difficulty_bg"
+        app:layout_constraintStart_toStartOf="@id/difficulty_bg"
+        app:layout_constraintTop_toTopOf="@id/difficulty_bg"
+        app:tint="@color/DARK_GREY" />
+
+    <TextView
+        android:id="@+id/difficulty_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="15dp"
+        android:fontFamily="@font/poppins_regular"
+        android:text="Difficulity"
+          app:layout_constraintTop_toTopOf="@id/difficulty_bg"
+        app:layout_constraintBottom_toBottomOf="@id/difficulty_bg"
+        app:layout_constraintStart_toEndOf="@id/exercise_difficulty_icon"
+        />
+
+    <TextView
+        android:id="@+id/exercise_workout_difficulty_level"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+
+        android:fontFamily="@font/poppins_regular"
+        android:text="Beginner"
+        android:layout_marginHorizontal="15dp"
+        app:layout_constraintEnd_toStartOf="@+id/difficulty_list_icon"
+        app:layout_constraintBottom_toBottomOf="@id/difficulty_bg"
+        app:layout_constraintTop_toTopOf="@id/difficulty_bg" />
+
+    <ImageView
+        android:id="@+id/difficulty_list_icon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="30dp"
+        android:src="@drawable/arrow_right_2"
+        app:layout_constraintBottom_toBottomOf="@id/difficulty_bg"
+        app:layout_constraintTop_toTopOf="@id/difficulty_bg"
+        app:layout_constraintEnd_toEndOf="@id/difficulty_bg"
+        app:tint="@color/DARK_GREY" />
+</androidx.constraintlayout.widget.ConstraintLayout>
